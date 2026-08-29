@@ -12,6 +12,14 @@
 #include <fcntl.h>
 #endif
 
+#ifndef PROGMEM
+#define PROGMEM
+#endif
+
+#ifndef F
+#define F(str) (str)
+#endif
+
 // Arduino types
 typedef uint8_t byte;
 
